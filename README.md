@@ -28,13 +28,15 @@ en Android 4.3 posterior.
 ---
 ## Imagenes
 ![Imgur](https://i.imgur.com/psT1eMp.png)
+---
 ![Imgur](https://i.imgur.com/o1wBdnF.png)
-
+---
 ![Imgur](https://i.imgur.com/AAKPgAD.png)
 ![Imgur](https://i.imgur.com/UBrnwpQ.png)
-Numero Incorrecto
-
+### Numero Incorrecto
+---
 ![Imgur](https://i.imgur.com/qlcPuvr.png)
 ![Imgur](https://i.imgur.com/YxGeaoT.png)
-Numero Correcto
+---
+### Numero Correcto
 
