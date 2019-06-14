@@ -5,10 +5,9 @@ Proyecto realizado en el IDE Android Studio en su version 3.4 y Gradle 3.4
 ---
 ## Detalles del proyecto
 - Lenguaje: JAVA
-- Base de datos: 
-    SQLITE->Login
-    Kit AA Machine Learning->Firebase 16.0.0 y 16.0.1
-    Heroku->Servidor (En realidad puede ser cualquier servidor para extraer la informacion)
+- SQLITE->Login
+- Kit AA Machine Learning->Firebase 16.0.0 y 16.0.1
+- Heroku->Servidor (En realidad puede ser cualquier servidor para extraer la informacion)
 - Version: 1.0
 
 ---
@@ -28,14 +27,14 @@ en Android 4.3 posterior.
 
 ---
 ## Imagenes
-! [Imgur](https://i.imgur.com/psT1eMp.png)
-! [Imgur](https://i.imgur.com/o1wBdnF.png)
+![Imgur](https://i.imgur.com/psT1eMp.png)
+![Imgur](https://i.imgur.com/o1wBdnF.png)
 
-! [Imgur](https://i.imgur.com/AAKPgAD.png)
-! [Imgur](https://i.imgur.com/UBrnwpQ.png)
+![Imgur](https://i.imgur.com/AAKPgAD.png)
+![Imgur](https://i.imgur.com/UBrnwpQ.png)
 Numero Incorrecto
 
-! [Imgur](https://i.imgur.com/qlcPuvr.png)
-! [Imgur](https://i.imgur.com/YxGeaoT.png)
+![Imgur](https://i.imgur.com/qlcPuvr.png)
+![Imgur](https://i.imgur.com/YxGeaoT.png)
 Numero Correcto
 
