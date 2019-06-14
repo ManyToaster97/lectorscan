@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">LectorScan</string>
+    <string name="noAplica">NA</string>
+    <string name="detectar">Detectar</string>
+    <string name="tomar_foto">Tomar Foto</string>
+    <string name="texto">Texto</string>
+    <string name="lectorscan">LectorScan</string>
+    <string name="nombre_usuario">Nombre Usuario</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="usuario_nuevo">¿Usuario Nuevo?</string>
+    <string name="registrar_usuario">Registrar Usuario</string>
+    <string name="iniciar_sesion">Iniciar Sesion</string>
+    <string name="correo_uanl">Correo (UANL)</string>
+    <string name="matricula">Matricula</string>
+    <string name="vaciar_campos">Vaciar Campos</string>
+    <string name="formulario_de_registro">Formulario de Registro</string>
+    <string name="rotar">Rotar</string>
+    <string name="ir_al_resultado">Ir al Resultado</string>
+    <string name="periodos">Clases:</string>
+    <string name="realizar_otra_busqueda">Realizar otra busqueda</string>
+    <string name="numero">Numero:</string>
+    <string name="resultados">Resultados</string>
+</resources>
